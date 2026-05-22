@@ -1,0 +1,29 @@
+{
+  "name": "library-system",
+  "version": "1.0.0",
+  "description": "School API library",
+  "homepage": "https://github.com/fbr734/intro-to-backend#readme",
+  "bugs": {
+    "url": "https://github.com/fbr734/intro-to-backend/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fbr734/intro-to-backend.git"
+  },
+  "license": "ISC",
+  "author": "RAPHAEL",
+  "main": "server.js",
+  "scripts": {
+  "start": "node server.js",
+  "dev": "nodemon server.js"
+},
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "mongoose": "^9.6.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
